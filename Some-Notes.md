@@ -1,0 +1,10 @@
+- ephemeral environment ideas for creating an ephemeral environment for developers
+- for uninstall it should ask "are you sure?" 
+- Backstage crossplane for managing all resources even outside the cluster in one central place 
+- add the repository address of helm to 'helm install command' so they don't need to add helm repo in their helm config. 
+- change 127.0.0.1 to a parameter 
+- build backstage docker image for all CPUs architectures 
+- Requirements for the minikube installation in readme 
+- hello is disabled but still deployed. 
+- capability to deploy on managed kubernetes in cloud providers  
+- platform architecture reference excel sheet for requirements of real customers 
